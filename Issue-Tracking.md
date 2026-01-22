@@ -2,11 +2,13 @@
 
 ## Iteration 1
 
-**Total:** 1 | **In Progress:** 0 | **Completed:** 0 | **Avg Cycle Time:** N/A
+**Total:** 2 | **In Progress:** 1 | **Completed:** 0 | **Avg Cycle Time:** N/A
 
 ### 📋 Assigned (In Progress)
 
-*No issues in progress*
+| Issue | Repo | Title | Assignee | Opened | Assigned |
+|-------|------|-------|----------|--------|----------|
+| #1 | znematov/demorepo | Issue 1 | znematov |  | 2026-01-22 |
 
 ### ✅ Closed (Completed)
 

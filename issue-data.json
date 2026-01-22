@@ -8,5 +8,15 @@
     "opened": "2026-01-22",
     "assigned": "",
     "closed": ""
+  },
+  "znematov/demorepo##1": {
+    "issue": "#1",
+    "repo": "znematov/demorepo",
+    "title": "Issue 1",
+    "assignee": "znematov",
+    "iteration": "Iteration 1",
+    "opened": "",
+    "assigned": "2026-01-22",
+    "closed": ""
   }
 }
