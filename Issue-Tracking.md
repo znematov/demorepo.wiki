@@ -2,7 +2,7 @@
 
 ## Iteration 1
 
-**Total:** 2 | **In Progress:** 1 | **Completed:** 1 | **Avg Cycle Time:** 0.0 days
+**Total:** 3 | **In Progress:** 1 | **Completed:** 1 | **Avg Cycle Time:** 0.0 days
 
 ### 📋 Assigned (In Progress)
 
