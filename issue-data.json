@@ -23,10 +23,10 @@
     "issue": "#4",
     "repo": "znematov/demorepo",
     "title": "Issue 4",
-    "assignee": "",
+    "assignee": "znematov",
     "iteration": "Iteration 1",
     "opened": "2026-01-22",
-    "assigned": "",
+    "assigned": "2026-01-22",
     "closed": ""
   }
 }
