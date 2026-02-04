@@ -33,10 +33,10 @@
     "issue": "#5",
     "repo": "znematov/demorepo",
     "title": "Test issue",
-    "assignee": "",
+    "assignee": "znematov",
     "iteration": "Unassigned",
     "opened": "2026-02-04",
-    "assigned": "",
+    "assigned": "2026-02-04",
     "closed": ""
   }
 }

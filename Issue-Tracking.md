@@ -2,11 +2,13 @@
 
 ## Unassigned
 
-**Total:** 1 | **In Progress:** 0 | **Completed:** 0 | **Avg Cycle Time:** N/A
+**Total:** 1 | **In Progress:** 1 | **Completed:** 0 | **Avg Cycle Time:** N/A
 
 ### 📋 Assigned (In Progress)
 
-*No issues in progress*
+| Issue | Repo | Title | Assignee | Opened | Assigned |
+|-------|------|-------|----------|--------|----------|
+| #5 | znematov/demorepo | Test issue | znematov | 2026-02-04 | 2026-02-04 |
 
 ### ✅ Closed (Completed)
 
