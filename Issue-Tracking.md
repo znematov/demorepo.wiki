@@ -1,5 +1,19 @@
 # Issue Tracking by Iteration
 
+## Unassigned
+
+**Total:** 1 | **In Progress:** 0 | **Completed:** 0 | **Avg Cycle Time:** N/A
+
+### 📋 Assigned (In Progress)
+
+*No issues in progress*
+
+### ✅ Closed (Completed)
+
+*No completed issues*
+
+---
+
 ## Iteration 1
 
 **Total:** 3 | **In Progress:** 2 | **Completed:** 1 | **Avg Cycle Time:** 0.0 days
